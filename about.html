@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | CA Manavanjan Bal, FCA</title>
+
+    <style>
+        /* --- Shared CSS --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #002244; /* ICAI Navy */
+            --accent-teal: #008080;  /* Professional Accent */
+            --text-dark: #333333;
+            --text-light: #ffffff;
+            --bg-grey: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+
+        /* --- Header & Navigation --- */
+        header {
+            background-color: var(--text-light);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 20px 0;
+        }
+
+        .nav-container {
+            width: 85%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-blue);
+            text-decoration: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--accent-teal);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background-color: var(--primary-blue);
+            color: var(--text-light);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.3rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            font-style: italic;
+        }
+
+        /* --- Main Content (Split Layout) --- */
+        .container {
+            width: 85%;
+            margin: 60px auto;
+            max-width: 1200px;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr; 
+            gap: 40px;
+            align-items: start;
+        }
+
+        /* Photo Container Styling */
+        .profile-img-container {
+            text-align: center;
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border: 1px solid #ddd;
+        }
+
+        .profile-img-container img {
+            width: 100%;       /* Forces image to fit the column width */
+            height: auto;      /* Maintains aspect ratio */
+            border-radius: 4px;
+            display: block;
+        }
+
+        .bio-text h2 {
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--accent-teal);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .bio-text p {
+            margin-bottom: 15px;
+        }
+
+        .competencies {
+            margin-top: 25px;
+            background-color: var(--bg-grey);
+            padding: 20px;
+            border-left: 5px solid var(--primary-blue);
+        }
+
+        .competencies ul {
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        .competencies li {
+            margin-bottom: 8px;
+            padding-left: 10px;
+            position: relative;
+        }
+        
+        .competencies li::before {
+            content: "•";
+            color: var(--accent-teal);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* --- Mission Statement --- */
+        .mission {
+            background-color: var(--bg-grey);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .mission blockquote {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--primary-blue);
+            max-width: 900px;
+            margin: auto;
+        }
+
+        /* --- Contact / Mail Section --- */
+        .contact-section {
+            padding: 60px 0;
+            text-align: center;
+            padding-bottom: 150px; 
+        }
+
+        .contact-box {
+            border: 1px solid #ddd;
+            display: inline-block;
+            padding: 40px 60px;
+            border-radius: 8px;
+            background: #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            text-align: left;
+            max-width: 600px;
+        }
+
+        .contact-box h3 {
+            color: var(--primary-blue);
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+        }
+
+        .contact-item {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+        .contact-item strong {
+            color: var(--primary-blue);
+            display: inline-block;
+            width: 100px; 
+        }
+
+        .email-link {
+            color: var(--accent-teal);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--primary-blue);
+            color: #ccc;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .disclaimer {
+            font-size: 0.8rem;
+            margin-top: 15px;
+            color: #889bb0;
+            width: 90%;
+            margin: auto;
+        }
+
+        /* --- Mobile Responsiveness --- */
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-container {
+                flex-direction: column;
+            }
+            nav a {
+                margin: 10px;
+                display: inline-block;
+            }
+            .contact-box {
+                padding: 25px;
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">CA Manavanjan Bal, FCA</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>About</h1>
+        <p>Professional Profile & Background</p>
+    </section>
+
+    <div class="container">
+        <div class="about-grid">
+            
+            <div class="profile-img-container">
+                <img src="Photo_MVB.jpeg" alt="CA Manavanjan Bal">
+            </div>
+
+            <div class="bio-text">
+                <h2>CA Manavanjan Bal, FCA</h2>
+                
+                <p>
+                    I am a Fellow Chartered Accountant (FCA) and a member of the
+                    Institute of Chartered Accountants of India (ICAI), based in Bhubaneswar.
+                </p>
+                
+                <p>
+                    I have professional experience in the areas of accounting, taxation,
+                    audit, finance, and statutory compliance. My professional work includes
+                    assignments relating to Income Tax, Goods and Services Tax (GST),
+                    Audit & Assurance, ROC compliance, and preparation of project reports.
+                </p>
+
+                <p>
+                    My experience spans across manufacturing organisations,
+                    infrastructure projects, non-profit organisations,
+                    and professional practice. I have been associated with assignments
+                    involving budgeting, MIS reporting, ERP (SAP) systems,
+                    and coordination with banks and statutory authorities.
+                </p>
+
+                <div class="competencies">
+                    <h3>Areas of Professional Work</h3>
+                    <ul>
+                        <li>Income Tax compliance and return filing</li>
+                        <li>GST registration, returns, and audit support</li>
+                        <li>Statutory, internal, concurrent, and bank audits</li>
+                        <li>Preparation of project reports and CMA data</li>
+                        <li>Budgeting and financial analysis</li>
+                        <li>MIS reporting and ERP-based accounting systems</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="mission">
+        <blockquote>
+            “To carry out professional assignments with due care, integrity,
+            and independence, in accordance with the ethical standards
+            prescribed by the Institute of Chartered Accountants of India.”
+        </blockquote>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-box">
+            <h3>Contact Information</h3>
+            
+            <div class="contact-item">
+                <strong>Address:</strong>
+                A/310, Krishna Tower,<br>
+                Nayapally, Bhubaneswar,<br>
+                Odisha – 751012
+            </div>
+
+            <div class="contact-item">
+                <strong>Mobile:</strong> 
+                +91 94387 36854
+            </div>
+
+            <div class="contact-item">
+                <strong>Email:</strong> 
+                <a href="mailto:manavanjan@gmail.com" class="email-link">
+                    manavanjan@gmail.com
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 CA Manavanjan Bal, FCA</p>
+        <div class="disclaimer">
+            <strong>Disclaimer:</strong>
+            As per the guidelines of the Institute of Chartered Accountants of India (ICAI),
+            this website is intended solely for informational purposes and does not
+            constitute professional advice or solicitation of work.
+        </div>
+    </footer>
+
+</body>
+</html>

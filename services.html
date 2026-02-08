@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | CA Manavanjan Bal, FCA</title>
+    <style>
+        /* --- Shared CSS (Matches About Page) --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #002244; /* ICAI Navy */
+            --accent-teal: #008080;  /* Accent */
+            --text-dark: #333333;
+            --text-light: #ffffff;
+            --bg-grey: #f4f4f4;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-grey);
+        }
+
+        /* --- Header --- */
+        header {
+            background-color: var(--text-light);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 20px 0;
+        }
+
+        .nav-container {
+            width: 85%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-blue);
+            text-decoration: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--accent-teal);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background-color: var(--primary-blue);
+            color: var(--text-light);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: auto;
+            opacity: 0.9;
+        }
+
+        /* --- Services Grid Section --- */
+        .container {
+            width: 85%;
+            margin: 60px auto;
+            max-width: 1200px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Service Cards Design */
+        .service-card {
+            background-color: var(--card-bg);
+            padding: 40px 30px;
+            border-radius: 5px;
+            border-top: 4px solid var(--accent-teal); /* Teal top border */
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px); /* Slight lift effect */
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        }
+
+        .service-card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .service-card p {
+            color: #555;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .service-list {
+            list-style: none;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        .service-list li {
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            color: #444;
+            padding-left: 15px;
+            position: relative;
+        }
+
+        .service-list li::before {
+            content: "•";
+            color: var(--accent-teal);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* --- Contact / Mail Section (Specific Request) --- */
+        .contact-section {
+            padding: 60px 0;
+            text-align: center;
+            background-color: #fff;
+            /* Extra space at bottom as requested */
+            padding-bottom: 150px; 
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .contact-box {
+            display: inline-block;
+            text-align: left;
+            max-width: 700px;
+            width: 90%;
+            background: #f9f9f9;
+            padding: 40px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+        }
+
+        .contact-box h3 {
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .contact-details p {
+            margin-bottom: 12px;
+            font-size: 1.05rem;
+        }
+
+        .contact-details strong {
+            color: var(--primary-blue);
+            min-width: 100px;
+            display: inline-block;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--primary-blue);
+            color: #ccc;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .disclaimer {
+            font-size: 0.8rem;
+            margin-top: 15px;
+            color: #889bb0;
+            width: 90%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* --- Mobile Responsiveness --- */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+            }
+            nav a {
+                margin: 10px;
+                display: inline-block;
+            }
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">CA Manavanjan Bal, FCA</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html" class="active">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Professional Services</h1>
+        <p>Comprehensive financial, compliance, and advisory solutions tailored to your business needs.</p>
+    </section>
+
+    <div class="container">
+        <div class="services-grid">
+
+            <div class="service-card">
+                <h3>Income Tax Compliance</h3>
+                <p>We provide end-to-end direct tax solutions for individuals, HUFs, and corporate entities, ensuring timely compliance with the Income Tax Act.</p>
+                <ul class="service-list">
+                    <li>ITR Filing (Individuals & Corporates)</li>
+                    <li>Tax Planning & Advisory</li>
+                    <li>Handling Scrutiny Assessments</li>
+                    <li>TDS/TCS Returns Filing</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>GST Registration & Returns</h3>
+                <p>Navigating the Goods and Services Tax landscape with precision to ensure your business remains compliant and avoids penalties.</p>
+                <ul class="service-list">
+                    <li>New GST Registration</li>
+                    <li>Monthly/Quarterly Return Filing (GSTR-1, 3B)</li>
+                    <li>Annual Returns (GSTR-9/9C)</li>
+                    <li>GST Advisory & Reconciliation</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>Audit & Assurance</h3>
+                <p>Independent verification of financial records to ensure accuracy, transparency, and adherence to accounting standards.</p>
+                <ul class="service-list">
+                    <li>Statutory Audit under Companies Act</li>
+                    <li>Tax Audit under Income Tax Act</li>
+                    <li>Internal & Management Audits</li>
+                    <li>Stock & Concurrent Audits</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>Company & ROC Compliance</h3>
+                <p>Assistance with Ministry of Corporate Affairs (MCA) regulations to ensure smooth corporate governance.</p>
+                <ul class="service-list">
+                    <li>Company Incorporation (Pvt Ltd, LLP, OPC)</li>
+                    <li>Annual ROC Filings (AOC-4, MGT-7)</li>
+                    <li>Director KYC & Appointment</li>
+                    <li>Maintenance of Statutory Registers</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>Project Reports & Finance</h3>
+                <p>Detailed financial documentation and reports required for banking, loans, and business expansion planning.</p>
+                <ul class="service-list">
+                    <li>Detailed Project Reports (DPR)</li>
+                    <li>CMA Data Preparation for Bank Loans</li>
+                    <li>Projected Financial Statements</li>
+                    <li>MSME Registration (Udyam)</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <section class="contact-section">
+        <div class="contact-box">
+            <h3>Contact for Professional Services</h3>
+            <div class="contact-details">
+                <p><strong>Address:</strong> A/310, Krishna Tower, Nayapally, Bhubaneswar, Odisha - 751012</p>
+                <p><strong>Mobile:</strong> +91 94387 36854</p>
+                <p><strong>Email:</strong> <a href="mailto:manvanjan@gmail.com" style="color:#008080; text-decoration:none;">manvanjan@gmail.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 CA Manavanjan Bal. All Rights Reserved.</p>
+        <div class="disclaimer">
+            <p><strong>Disclaimer:</strong> As per the guidelines issued by the Institute of Chartered Accountants of India (ICAI), this website is strictly for information purposes only. It is not intended to solicit work or advertise services.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

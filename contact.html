@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | CA Manavanjan Bal, FCA</title>
+    <style>
+        /* --- Shared CSS (Matches About & Services) --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #002244; /* ICAI Navy */
+            --accent-teal: #008080;  /* Professional Accent */
+            --text-dark: #333333;
+            --text-light: #ffffff;
+            --bg-grey: #f9f9f9;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-grey);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* --- Header --- */
+        header {
+            background-color: var(--text-light);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 20px 0;
+        }
+
+        .nav-container {
+            width: 85%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-blue);
+            text-decoration: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--accent-teal);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background-color: var(--primary-blue);
+            color: var(--text-light);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* --- Contact Layout --- */
+        .container {
+            width: 85%;
+            margin: 60px auto;
+            max-width: 1100px;
+            /* !! IMPORTANT: Bottom spacing as requested !! */
+            margin-bottom: 150px; 
+            flex: 1;
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            background-color: var(--card-bg);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* Left Side: Contact Info */
+        .contact-info {
+            padding: 50px;
+            background-color: #fff;
+        }
+
+        .contact-info h2 {
+            color: var(--primary-blue);
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--accent-teal);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .info-item {
+            margin-bottom: 30px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .icon {
+            font-size: 1.5rem;
+            margin-right: 15px;
+            color: var(--accent-teal);
+            width: 30px;
+            text-align: center;
+        }
+
+        .details h4 {
+            color: var(--primary-blue);
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+
+        .details p, .details a {
+            color: #555;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        .details a:hover {
+            color: var(--accent-teal);
+            text-decoration: underline;
+        }
+
+        /* Right Side: Map */
+        .map-container {
+            background-color: #eee;
+            min-height: 400px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--primary-blue);
+            color: #ccc;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.9rem;
+            margin-top: auto;
+        }
+
+        .disclaimer {
+            font-size: 0.8rem;
+            margin-top: 15px;
+            color: #889bb0;
+            width: 90%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* --- Mobile Responsiveness --- */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+            }
+            nav a {
+                margin: 10px;
+                display: inline-block;
+            }
+            .contact-wrapper {
+                grid-template-columns: 1fr; /* Stack map below text */
+            }
+            .contact-info {
+                padding: 30px;
+            }
+            .map-container {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">CA Manavanjan Bal, FCA</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Contact Us</h1>
+        <p>Get in touch for professional assistance.</p>
+    </section>
+
+    <div class="container">
+        <div class="contact-wrapper">
+            
+            <div class="contact-info">
+                <h2>Office Details</h2>
+                
+                <div class="info-item">
+                    <div class="icon">📍</div>
+                    <div class="details">
+                        <h4>Office Location</h4>
+                        <p>A/310, Krishna Tower,<br>
+                        Nayapally, Bhubaneswar,<br>
+                        Odisha - 751012</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon">📞</div>
+                    <div class="details">
+                        <h4>Phone</h4>
+                        <p><a href="tel:9438736854">+91 94387 36854</a></p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon">✉️</div>
+                    <div class="details">
+                        <h4>Email</h4>
+                        <p><a href="mailto:manavanjan@gmail.com">manavanjan@gmail.com</a></p>
+                    </div>
+                </div>
+
+                <p style="margin-top: 20px; font-size: 0.9rem; color: #777; font-style: italic;">
+                    * Meetings by appointment only.
+                </p>
+            </div>
+
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3742.163777421876!2d85.817!3d20.293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1909bed5770b97%3A0x6e312f3604313028!2sKrishna%20Tower%2C%20Nayapalli%2C%20Bhubaneswar!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CA Manavanjan Bal. All Rights Reserved.</p>
+        <div class="disclaimer">
+            <p><strong>Disclaimer:</strong> As per the guidelines issued by the Institute of Chartered Accountants of India (ICAI), this website is strictly for information purposes only. It is not intended to solicit work or advertise services. By accessing this website, the user acknowledges that they are seeking information of their own accord.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
